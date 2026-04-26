@@ -1,0 +1,178 @@
+# Onboarding plan for Alex Rivera
+# Generated: 2026-04-26T03:12:23Z
+# Role: Full Stack Engineer
+# Start date: 2024-02-01
+
+engineer:
+  name: "Alex Rivera"
+  slug: "alex-rivera"
+  role: "fullstack"
+  role_display: "Full Stack Engineer"
+  start_date: "2024-02-01"
+  manager: "Nick Seeber"
+  buddy: "Jane Smith"
+  email: ""
+
+metadata:
+  generated_at: "2026-04-26T03:12:23Z"
+  tool_version: "1.0.0"
+  total_tasks: 0
+
+# Target milestones (edit as needed for your team)
+milestones:
+  day_1:
+    label: "Day 1 - Access and orientation"
+    goals:
+      - "Laptop is set up and working"
+      - "All core accounts are provisioned"
+      - "Met the immediate team"
+      - "Dev environment is running"
+
+  week_1:
+    label: "Week 1 - Foundations"
+    goals:
+      - "All required tools installed and verified"
+      - "Can run the local development environment end-to-end"
+      - "Read the key architecture and team process docs"
+      - "Completed first 1:1 with manager"
+
+  week_2:
+    label: "Week 2 - Integration"
+    goals:
+      - "Submitted first pull request"
+      - "Participated in at least one code review"
+      - "Attended a team planning or retro meeting"
+      - "Has a clear understanding of the team's current sprint goals"
+
+  day_30:
+    label: "Day 30 - Contributing"
+    goals:
+      - "Has shipped at least one feature or bug fix to production"
+      - "Comfortable with the deployment process"
+      - "Knows who to ask for help across teams"
+      - "Completed all required onboarding tasks"
+
+# Progress tracking - managed by the `onboard complete` command
+# Do not edit this section manually
+progress:
+  completed_items: []
+  last_updated: "2026-04-26T03:12:23Z"
+  completion_percentage: 0
+
+# Role-specific task list
+# Items are tracked by ID in the progress.completed_items list above
+tasks:
+
+  environment:
+
+    - id: "fs-env-001"
+      title: "Install Node.js (LTS) and verify version"
+      description: "Install Node.js LTS via nvm or direct download. Run `node --version` to confirm."
+      estimated_hours: 0.5
+      required: true
+      status: "pending"
+
+    - id: "fs-env-002"
+      title: "Install Docker Desktop and verify daemon is running"
+      description: "Install Docker Desktop and run `docker run hello-world` to confirm the daemon is healthy."
+      estimated_hours: 0.5
+      required: true
+      status: "pending"
+
+    - id: "fs-env-003"
+      title: "Install Python 3.11+ and configure a virtual environment"
+      description: "Install Python via pyenv or direct download. Create a venv and confirm pip works."
+      estimated_hours: 0.5
+      required: true
+      status: "pending"
+
+    - id: "fs-env-004"
+      title: "Install and configure VS Code with recommended extensions"
+      description: "Install VS Code with ESLint, Prettier, GitLens, Python, and Docker extensions."
+      estimated_hours: 0.5
+      required: true
+      status: "pending"
+
+    - id: "fs-env-005"
+      title: "Clone frontend and backend repos and run both locally"
+      description: "Get both repos running locally and confirm they communicate (e.g., API calls succeed from the frontend dev server)."
+      estimated_hours: 2.0
+      required: true
+      status: "pending"
+
+    - id: "fs-env-006"
+      title: "Install a database client and connect to local DB"
+      description: "Install TablePlus or DBeaver and connect to the local development database."
+      estimated_hours: 0.5
+      required: true
+      status: "pending"
+
+    - id: "fs-env-007"
+      title: "Install an API testing tool (Insomnia or Postman)"
+      description: "Install Insomnia or Postman and import the team's shared API collection."
+      estimated_hours: 0.5
+      required: true
+      status: "pending"
+
+
+  access:
+
+    - id: "fs-acc-001"
+      title: "Request Figma access and join the design system workspace"
+      description: "Get Figma access and review the design system to understand UI standards."
+      estimated_hours: 0.25
+      required: true
+      status: "pending"
+
+    - id: "fs-acc-002"
+      title: "Join #frontend, #backend, and #design-system Slack channels"
+      description: "Stay connected to both frontend and backend discussions."
+      estimated_hours: 0.25
+      required: true
+      status: "pending"
+
+    - id: "fs-acc-003"
+      title: "Get added to both frontend and backend GitHub teams"
+      description: "Confirm write access to all relevant repositories."
+      estimated_hours: 0.25
+      required: true
+      status: "pending"
+
+    - id: "fs-acc-004"
+      title: "Get AWS IAM dev credentials"
+      description: "Submit an IT ticket for developer-level AWS access. Scope: dev account only."
+      estimated_hours: 0.25
+      required: true
+      status: "pending"
+
+
+  learning:
+
+    - id: "fs-lrn-001"
+      title: "Read the system architecture overview"
+      description: "Review the system diagram covering both frontend and backend services."
+      estimated_hours: 2.0
+      required: true
+      status: "pending"
+
+    - id: "fs-lrn-002"
+      title: "Review the frontend component library and Storybook"
+      description: "Browse the internal Storybook to understand UI components available for use."
+      estimated_hours: 1.0
+      required: true
+      status: "pending"
+
+    - id: "fs-lrn-003"
+      title: "Trace a full request from UI to database"
+      description: "Walk through a complete user action from button click through the API to the DB and back."
+      estimated_hours: 2.0
+      required: true
+      status: "pending"
+
+    - id: "fs-lrn-004"
+      title: "Submit your first full-stack pull request"
+      description: "Pick a small feature or bug fix that requires both frontend and backend changes."
+      estimated_hours: 4.0
+      required: true
+      status: "pending"
+

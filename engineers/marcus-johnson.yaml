@@ -1,0 +1,179 @@
+# Onboarding plan for Marcus Johnson
+# Generated: 2024-01-22T09:00:00Z
+# Role: DevOps / Platform Engineer
+# Start date: 2024-01-22
+
+engineer:
+  name: "Marcus Johnson"
+  slug: "marcus-johnson"
+  role: "devops"
+  role_display: "DevOps / Platform Engineer"
+  start_date: "2024-01-22"
+  manager: "Nick Seeber"
+  buddy: "Priya Patel"
+  email: "marcus.johnson@example.com"
+
+metadata:
+  generated_at: "2024-01-22T09:00:00Z"
+  tool_version: "1.0.0"
+
+milestones:
+  day_1:
+    label: "Day 1 - Access and orientation"
+    goals:
+      - "Laptop is set up and working"
+      - "All core accounts are provisioned"
+      - "Met the immediate team"
+      - "Dev environment is running"
+  week_1:
+    label: "Week 1 - Foundations"
+    goals:
+      - "All required tools installed and verified"
+      - "Can run the local development environment end-to-end"
+      - "Read the key architecture and team process docs"
+      - "Completed first 1:1 with manager"
+  week_2:
+    label: "Week 2 - Integration"
+    goals:
+      - "Submitted first pull request"
+      - "Participated in at least one code review"
+      - "Attended a team planning or retro meeting"
+      - "Has a clear understanding of the team's current sprint goals"
+  day_30:
+    label: "Day 30 - Contributing"
+    goals:
+      - "Has shipped at least one feature or bug fix to production"
+      - "Comfortable with the deployment process"
+      - "Knows who to ask for help across teams"
+      - "Completed all required onboarding tasks"
+
+progress:
+  completed_items:
+    - do-env-001
+    - do-env-002
+    - do-acc-003
+  last_updated: "2024-01-23T16:00:00Z"
+  completion_percentage: 20
+
+tasks:
+  environment:
+    - id: do-env-001
+      title: "Install the AWS CLI and configure local credentials"
+      description: "Install AWS CLI v2. Run `aws configure` with your credentials and confirm with `aws sts get-caller-identity`."
+      estimated_hours: 0.5
+      required: true
+      status: complete
+
+    - id: do-env-002
+      title: "Install the GCP CLI (gcloud) and authenticate"
+      description: "Install gcloud SDK and run `gcloud auth login`. Confirm access to the dev project."
+      estimated_hours: 0.5
+      required: true
+      status: complete
+
+    - id: do-env-003
+      title: "Install Terraform and verify version"
+      description: "Install Terraform (pin to the team's specified version via tfenv). Run `terraform --version`."
+      estimated_hours: 0.5
+      required: true
+      status: pending
+
+    - id: do-env-004
+      title: "Install kubectl and configure kubeconfig"
+      description: "Install kubectl and run `kubectl get nodes` against the dev cluster to confirm access."
+      estimated_hours: 0.75
+      required: true
+      status: pending
+
+    - id: do-env-005
+      title: "Install Helm and verify access to the internal chart repository"
+      description: "Install Helm and add the internal chart repo. Run `helm repo update` to confirm."
+      estimated_hours: 0.5
+      required: false
+      status: pending
+
+    - id: do-env-006
+      title: "Install Docker Desktop and verify daemon is running"
+      description: "Install Docker Desktop and confirm you can build and push images to the internal registry."
+      estimated_hours: 0.5
+      required: true
+      status: pending
+
+    - id: do-env-007
+      title: "Configure Vault or secrets manager CLI access"
+      description: "Install the Vault CLI (or equivalent) and authenticate against the dev Vault instance."
+      estimated_hours: 0.75
+      required: true
+      status: pending
+
+  access:
+    - id: do-acc-001
+      title: "Get AWS IAM credentials - dev and staging environments"
+      description: "Request elevated IAM access (dev + staging). DevOps engineers typically get broader access than developers."
+      estimated_hours: 0.5
+      required: true
+      status: pending
+
+    - id: do-acc-002
+      title: "Get added to the on-call rotation (shadow only for first month)"
+      description: "Join PagerDuty as a shadow. You should receive alerts but not be the primary responder for 30 days."
+      estimated_hours: 0.5
+      required: true
+      status: pending
+
+    - id: do-acc-003
+      title: "Join #platform, #incidents, #deployments, and #infra-alerts Slack channels"
+      description: "These channels are the operational heartbeat of the platform team."
+      estimated_hours: 0.25
+      required: true
+      status: complete
+
+    - id: do-acc-004
+      title: "Get access to the Terraform state backend (S3 + DynamoDB)"
+      description: "Confirm you can run `terraform init` on the infrastructure repo and access remote state."
+      estimated_hours: 0.5
+      required: true
+      status: pending
+
+    - id: do-acc-005
+      title: "Get read access to the CI/CD platform (GitHub Actions or Jenkins)"
+      description: "Confirm you can view pipeline runs and logs for all services."
+      estimated_hours: 0.25
+      required: true
+      status: pending
+
+  learning:
+    - id: do-lrn-001
+      title: "Review the infrastructure repository structure"
+      description: "Understand how Terraform modules are organized, how environments are separated, and where shared modules live."
+      estimated_hours: 2.0
+      required: true
+      status: pending
+
+    - id: do-lrn-002
+      title: "Read the incident response runbook"
+      description: "Review the full incident response process, severity definitions, and escalation paths."
+      estimated_hours: 1.5
+      required: true
+      status: pending
+
+    - id: do-lrn-003
+      title: "Shadow a deployment from staging to production"
+      description: "Observe a full deployment cycle. Review the deploy checklist, approval gates, and rollback procedure."
+      estimated_hours: 2.0
+      required: true
+      status: pending
+
+    - id: do-lrn-004
+      title: "Review the SLI/SLO definitions and alerting rules"
+      description: "Understand what is being measured, the error budget calculation, and how alerts are tuned."
+      estimated_hours: 1.5
+      required: true
+      status: pending
+
+    - id: do-lrn-005
+      title: "Make your first infrastructure change via pull request"
+      description: "Pick a low-risk Terraform change (tagging, variable cleanup, etc.) and submit a PR following the team's review process."
+      estimated_hours: 3.0
+      required: true
+      status: pending

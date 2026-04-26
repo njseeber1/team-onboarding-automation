@@ -1,0 +1,136 @@
+---
+# Environment validation checks run by `onboard check`
+# Each check defines how to detect a tool, what version to expect, and how to parse the output.
+
+checks:
+  - id: git
+    display_name: "Git"
+    command: ["git", "--version"]
+    # Extract version from output like: "git version 2.43.0"
+    version_pattern: 'git version (\d+\.\d+[\.\d]*)'
+    minimum_version: "2.30.0"
+    required: true
+    install_hint: "https://git-scm.com/downloads"
+    roles: [frontend, backend, fullstack, devops]
+
+  - id: python
+    display_name: "Python 3"
+    # Try python3 first (Linux/macOS), fall back to py launcher (Windows)
+    command: ["python3", "--version"]
+    fallback_command: ["py", "--version"]
+    # Output: "Python 3.11.6"
+    version_pattern: 'Python (\d+\.\d+[\.\d]*)'
+    minimum_version: "3.10.0"
+    required: true
+    install_hint: "https://www.python.org/downloads/ or use pyenv"
+    roles: [backend, fullstack, devops]
+
+  - id: node
+    display_name: "Node.js"
+    command: ["node", "--version"]
+    # Output: "v20.11.0"
+    version_pattern: 'v(\d+\.\d+[\.\d]*)'
+    minimum_version: "18.0.0"
+    required: true
+    install_hint: "https://nodejs.org or use nvm: https://github.com/nvm-sh/nvm"
+    roles: [frontend, fullstack]
+
+  - id: npm
+    display_name: "npm"
+    command: ["npm", "--version"]
+    # Output: "10.2.4"
+    version_pattern: '(\d+\.\d+[\.\d]*)'
+    minimum_version: "8.0.0"
+    required: true
+    install_hint: "Installed with Node.js - update with: npm install -g npm"
+    roles: [frontend, fullstack]
+
+  - id: docker
+    display_name: "Docker"
+    command: ["docker", "--version"]
+    # Output: "Docker version 24.0.7, build afdd53b"
+    version_pattern: 'Docker version (\d+\.\d+[\.\d]*)'
+    minimum_version: "20.10.0"
+    required: true
+    install_hint: "https://docs.docker.com/get-docker/"
+    roles: [backend, fullstack, devops]
+
+  - id: docker_compose
+    display_name: "Docker Compose"
+    command: ["docker", "compose", "version"]
+    # Output: "Docker Compose version v2.24.0"
+    version_pattern: 'version v?(\d+\.\d+[\.\d]*)'
+    minimum_version: "2.0.0"
+    required: true
+    install_hint: "Bundled with Docker Desktop. Standalone: https://docs.docker.com/compose/install/"
+    roles: [backend, fullstack, devops]
+
+  - id: aws_cli
+    display_name: "AWS CLI"
+    command: ["aws", "--version"]
+    # Output: "aws-cli/2.15.10 Python/3.11.6 ..."
+    version_pattern: 'aws-cli/(\d+\.\d+[\.\d]*)'
+    minimum_version: "2.0.0"
+    required: true
+    install_hint: "https://docs.aws.amazon.com/cli/latest/userguide/getting-started-install.html"
+    roles: [backend, devops]
+
+  - id: terraform
+    display_name: "Terraform"
+    command: ["terraform", "--version"]
+    # Output: "Terraform v1.6.6\non linux_amd64"
+    version_pattern: 'Terraform v(\d+\.\d+[\.\d]*)'
+    minimum_version: "1.3.0"
+    required: true
+    install_hint: "https://developer.hashicorp.com/terraform/install or use tfenv"
+    roles: [devops]
+
+  - id: kubectl
+    display_name: "kubectl"
+    command: ["kubectl", "version", "--client", "--output=yaml"]
+    # Output includes: "gitVersion: v1.28.4"
+    version_pattern: 'gitVersion: v(\d+\.\d+[\.\d]*)'
+    minimum_version: "1.25.0"
+    required: true
+    install_hint: "https://kubernetes.io/docs/tasks/tools/"
+    roles: [devops]
+
+  - id: helm
+    display_name: "Helm"
+    command: ["helm", "version", "--short"]
+    # Output: "v3.13.3+g..."
+    version_pattern: 'v(\d+\.\d+[\.\d]*)'
+    minimum_version: "3.10.0"
+    required: false
+    install_hint: "https://helm.sh/docs/intro/install/"
+    roles: [devops]
+
+  - id: gcloud
+    display_name: "gcloud CLI"
+    command: ["gcloud", "--version"]
+    # Output: "Google Cloud SDK 459.0.0\n..."
+    version_pattern: 'Google Cloud SDK (\d+\.\d+[\.\d]*)'
+    minimum_version: "400.0.0"
+    required: false
+    install_hint: "https://cloud.google.com/sdk/docs/install"
+    roles: [devops]
+
+  - id: ssh
+    display_name: "SSH"
+    command: ["ssh", "-V"]
+    # Output goes to stderr: "OpenSSH_9.5p1, OpenSSL 3.1.4 ..."
+    version_pattern: 'OpenSSH_(\d+\.\d+)'
+    minimum_version: "8.0"
+    required: true
+    install_hint: "Install OpenSSH for your OS. On Windows: Settings > Optional Features > OpenSSH Client"
+    roles: [frontend, backend, fullstack, devops]
+
+  - id: make
+    display_name: "Make"
+    command: ["make", "--version"]
+    # Output: "GNU Make 4.4.1\n..."
+    version_pattern: 'GNU Make (\d+\.\d+[\.\d]*)'
+    minimum_version: "4.0.0"
+    required: false
+    install_hint: "On macOS: xcode-select --install | On Linux: apt install build-essential | On Windows: install via chocolatey or WSL"
+    roles: [backend, fullstack, devops]

@@ -1,0 +1,149 @@
+engineer:
+  name: Jane Smith
+  slug: jane-smith
+  role: frontend
+  role_display: Frontend Engineer
+  start_date: '2024-01-15'
+  manager: Nick Seeber
+  buddy: Alex Chen
+  email: jane.smith@example.com
+metadata:
+  generated_at: '2024-01-15T09:00:00Z'
+  tool_version: 1.0.0
+milestones:
+  day_1:
+    label: Day 1 - Access and orientation
+    goals:
+    - Laptop is set up and working
+    - All core accounts are provisioned
+    - Met the immediate team
+    - Dev environment is running
+  week_1:
+    label: Week 1 - Foundations
+    goals:
+    - All required tools installed and verified
+    - Can run the local development environment end-to-end
+    - Read the key architecture and team process docs
+    - Completed first 1:1 with manager
+  week_2:
+    label: Week 2 - Integration
+    goals:
+    - Submitted first pull request
+    - Participated in at least one code review
+    - Attended a team planning or retro meeting
+    - Has a clear understanding of the team's current sprint goals
+  day_30:
+    label: Day 30 - Contributing
+    goals:
+    - Has shipped at least one feature or bug fix to production
+    - Comfortable with the deployment process
+    - Knows who to ask for help across teams
+    - Completed all required onboarding tasks
+progress:
+  completed_items:
+  - fe-env-001
+  - fe-env-002
+  - fe-env-003
+  - fe-env-004
+  - fe-env-005
+  - fe-acc-001
+  - fe-acc-002
+  - fe-acc-004
+  - fe-lrn-001
+  - fe-acc-003
+  last_updated: '2026-04-26T03:12:49Z'
+  completion_percentage: 83
+tasks:
+  environment:
+  - id: fe-env-001
+    title: Install Node.js (LTS) and verify version
+    description: Install Node.js LTS via nvm or direct download. Run `node --version`
+      to confirm.
+    estimated_hours: 0.5
+    required: true
+    status: complete
+  - id: fe-env-002
+    title: Install and configure VS Code
+    description: Install VS Code and the team's recommended extension pack (ESLint,
+      Prettier, GitLens, React snippets).
+    estimated_hours: 0.5
+    required: true
+    status: complete
+  - id: fe-env-003
+    title: Configure npm/yarn and access internal registry
+    description: Set up npm credentials and confirm you can install packages from
+      the internal registry.
+    estimated_hours: 0.5
+    required: true
+    status: complete
+  - id: fe-env-004
+    title: Clone the frontend monorepo and run locally
+    description: Clone the repo, run `npm install`, and start the dev server. Confirm
+      the app loads in your browser.
+    estimated_hours: 1.0
+    required: true
+    status: complete
+  - id: fe-env-005
+    title: Install browser dev tools and extensions
+    description: Install React DevTools and Redux DevTools browser extensions.
+    estimated_hours: 0.25
+    required: true
+    status: complete
+  access:
+  - id: fe-acc-001
+    title: Request Figma access and join the design system workspace
+    description: Email your manager or submit an IT ticket for Figma access. Open
+      the design system file to confirm access.
+    estimated_hours: 0.25
+    required: true
+    status: complete
+  - id: fe-acc-002
+    title: 'Join the #frontend and #design-system Slack channels'
+    description: Join relevant Slack channels to stay current on frontend and design
+      discussions.
+    estimated_hours: 0.25
+    required: true
+    status: complete
+  - id: fe-acc-003
+    title: Review the component library and Storybook
+    description: Browse the internal Storybook instance to understand the available
+      component catalog.
+    estimated_hours: 1.0
+    required: true
+    status: complete
+  - id: fe-acc-004
+    title: Get added to frontend team in GitHub
+    description: Confirm your GitHub handle has been added to the frontend team with
+      write access to relevant repos.
+    estimated_hours: 0.25
+    required: true
+    status: complete
+  learning:
+  - id: fe-lrn-001
+    title: Read the frontend architecture decision records (ADRs)
+    description: Review the top 5 ADRs covering state management, routing, and testing
+      strategy.
+    estimated_hours: 1.5
+    required: true
+    status: complete
+  - id: fe-lrn-002
+    title: Complete the internal React patterns doc
+    description: Read through the team's documented patterns for data fetching, form
+      handling, and component structure.
+    estimated_hours: 2.0
+    required: true
+    status: pending
+  - id: fe-lrn-003
+    title: Shadow a code review
+    description: Observe a senior engineer review a pull request. Ask questions about
+      the review criteria.
+    estimated_hours: 1.0
+    required: false
+    status: pending
+  - id: fe-lrn-004
+    title: Submit your first small pull request
+    description: Pick a 'good first issue' from the backlog and submit a PR. The goal
+      is to go through the full review cycle.
+    estimated_hours: 3.0
+    required: true
+    status: pending

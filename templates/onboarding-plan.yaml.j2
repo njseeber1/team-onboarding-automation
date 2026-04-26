@@ -1,0 +1,75 @@
+# Onboarding plan for {{ engineer.name }}
+# Generated: {{ generated_at }}
+# Role: {{ engineer.role_display }}
+# Start date: {{ engineer.start_date }}
+
+engineer:
+  name: "{{ engineer.name }}"
+  slug: "{{ engineer.slug }}"
+  role: "{{ engineer.role }}"
+  role_display: "{{ engineer.role_display }}"
+  start_date: "{{ engineer.start_date }}"
+  manager: "{{ engineer.manager | default('TBD') }}"
+  buddy: "{{ engineer.buddy | default('TBD') }}"
+  email: "{{ engineer.email | default('') }}"
+
+metadata:
+  generated_at: "{{ generated_at }}"
+  tool_version: "{{ tool_version }}"
+  total_tasks: {{ tasks | sum(attribute='items') if tasks is iterable else 0 }}
+
+# Target milestones (edit as needed for your team)
+milestones:
+  day_1:
+    label: "Day 1 - Access and orientation"
+    goals:
+      - "Laptop is set up and working"
+      - "All core accounts are provisioned"
+      - "Met the immediate team"
+      - "Dev environment is running"
+
+  week_1:
+    label: "Week 1 - Foundations"
+    goals:
+      - "All required tools installed and verified"
+      - "Can run the local development environment end-to-end"
+      - "Read the key architecture and team process docs"
+      - "Completed first 1:1 with manager"
+
+  week_2:
+    label: "Week 2 - Integration"
+    goals:
+      - "Submitted first pull request"
+      - "Participated in at least one code review"
+      - "Attended a team planning or retro meeting"
+      - "Has a clear understanding of the team's current sprint goals"
+
+  day_30:
+    label: "Day 30 - Contributing"
+    goals:
+      - "Has shipped at least one feature or bug fix to production"
+      - "Comfortable with the deployment process"
+      - "Knows who to ask for help across teams"
+      - "Completed all required onboarding tasks"
+
+# Progress tracking - managed by the `onboard complete` command
+# Do not edit this section manually
+progress:
+  completed_items: []
+  last_updated: "{{ generated_at }}"
+  completion_percentage: 0
+
+# Role-specific task list
+# Items are tracked by ID in the progress.completed_items list above
+tasks:
+{% for category, items in task_categories.items() %}
+  {{ category }}:
+{% for item in items %}
+    - id: "{{ item.id }}"
+      title: "{{ item.title }}"
+      description: "{{ item.description }}"
+      estimated_hours: {{ item.estimated_hours }}
+      required: {{ item.required | lower }}
+      status: "pending"
+{% endfor %}
+{% endfor %}

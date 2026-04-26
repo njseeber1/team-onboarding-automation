@@ -1,0 +1,386 @@
+---
+# Role-specific onboarding task definitions
+# Each role includes a set of categorized tasks with IDs, descriptions, and estimated time.
+
+roles:
+  frontend:
+    display_name: "Frontend Engineer"
+    description: "React-focused frontend development"
+    tasks:
+      environment:
+        - id: fe-env-001
+          title: "Install Node.js (LTS) and verify version"
+          description: "Install Node.js LTS via nvm or direct download. Run `node --version` to confirm."
+          estimated_hours: 0.5
+          required: true
+
+        - id: fe-env-002
+          title: "Install and configure VS Code"
+          description: "Install VS Code and the team's recommended extension pack (ESLint, Prettier, GitLens, React snippets)."
+          estimated_hours: 0.5
+          required: true
+
+        - id: fe-env-003
+          title: "Configure npm/yarn and access internal registry"
+          description: "Set up npm credentials and confirm you can install packages from the internal registry."
+          estimated_hours: 0.5
+          required: true
+
+        - id: fe-env-004
+          title: "Clone the frontend monorepo and run locally"
+          description: "Clone the repo, run `npm install`, and start the dev server. Confirm the app loads in your browser."
+          estimated_hours: 1.0
+          required: true
+
+        - id: fe-env-005
+          title: "Install browser dev tools and extensions"
+          description: "Install React DevTools and Redux DevTools browser extensions."
+          estimated_hours: 0.25
+          required: true
+
+      access:
+        - id: fe-acc-001
+          title: "Request Figma access and join the design system workspace"
+          description: "Email your manager or submit an IT ticket for Figma access. Open the design system file to confirm access."
+          estimated_hours: 0.25
+          required: true
+
+        - id: fe-acc-002
+          title: "Join the #frontend and #design-system Slack channels"
+          description: "Join relevant Slack channels to stay current on frontend and design discussions."
+          estimated_hours: 0.25
+          required: true
+
+        - id: fe-acc-003
+          title: "Review the component library and Storybook"
+          description: "Browse the internal Storybook instance to understand the available component catalog."
+          estimated_hours: 1.0
+          required: true
+
+        - id: fe-acc-004
+          title: "Get added to frontend team in GitHub"
+          description: "Confirm your GitHub handle has been added to the frontend team with write access to relevant repos."
+          estimated_hours: 0.25
+          required: true
+
+      learning:
+        - id: fe-lrn-001
+          title: "Read the frontend architecture decision records (ADRs)"
+          description: "Review the top 5 ADRs covering state management, routing, and testing strategy."
+          estimated_hours: 1.5
+          required: true
+
+        - id: fe-lrn-002
+          title: "Complete the internal React patterns doc"
+          description: "Read through the team's documented patterns for data fetching, form handling, and component structure."
+          estimated_hours: 2.0
+          required: true
+
+        - id: fe-lrn-003
+          title: "Shadow a code review"
+          description: "Observe a senior engineer review a pull request. Ask questions about the review criteria."
+          estimated_hours: 1.0
+          required: false
+
+        - id: fe-lrn-004
+          title: "Submit your first small pull request"
+          description: "Pick a 'good first issue' from the backlog and submit a PR. The goal is to go through the full review cycle."
+          estimated_hours: 3.0
+          required: true
+
+  backend:
+    display_name: "Backend Engineer"
+    description: "API, services, and data infrastructure"
+    tasks:
+      environment:
+        - id: be-env-001
+          title: "Install Docker Desktop and verify daemon is running"
+          description: "Install Docker Desktop and run `docker run hello-world` to confirm the daemon is healthy."
+          estimated_hours: 0.5
+          required: true
+
+        - id: be-env-002
+          title: "Install Python 3.11+ and configure a virtual environment"
+          description: "Install Python via pyenv or direct download. Create a venv and confirm pip works."
+          estimated_hours: 0.5
+          required: true
+
+        - id: be-env-003
+          title: "Install and configure a database client (TablePlus or DBeaver)"
+          description: "Install your preferred DB client and connect to the local development database."
+          estimated_hours: 0.5
+          required: true
+
+        - id: be-env-004
+          title: "Clone the backend services repo and run the local stack"
+          description: "Clone the repo, run `docker compose up`, and confirm all services start cleanly."
+          estimated_hours: 1.5
+          required: true
+
+        - id: be-env-005
+          title: "Install an API testing tool (Insomnia or Postman)"
+          description: "Install Insomnia or Postman and import the team's shared collection."
+          estimated_hours: 0.5
+          required: true
+
+        - id: be-env-006
+          title: "Install the AWS CLI and configure local credentials"
+          description: "Install AWS CLI v2 and run `aws configure` with your dev credentials. Confirm access with `aws sts get-caller-identity`."
+          estimated_hours: 0.5
+          required: true
+
+      access:
+        - id: be-acc-001
+          title: "Get AWS IAM credentials for the dev environment"
+          description: "Submit an IT ticket for developer-level AWS IAM access. Scope: dev account only."
+          estimated_hours: 0.25
+          required: true
+
+        - id: be-acc-002
+          title: "Join #backend, #platform, and #incidents Slack channels"
+          description: "Stay connected to backend and on-call discussions."
+          estimated_hours: 0.25
+          required: true
+
+        - id: be-acc-003
+          title: "Get added to backend team in GitHub"
+          description: "Confirm write access to backend service repositories."
+          estimated_hours: 0.25
+          required: true
+
+        - id: be-acc-004
+          title: "Access the internal API documentation portal"
+          description: "Confirm you can log in and browse API specs on the internal developer portal."
+          estimated_hours: 0.25
+          required: true
+
+      learning:
+        - id: be-lrn-001
+          title: "Read the service architecture overview doc"
+          description: "Review the system diagram and service ownership map in Confluence."
+          estimated_hours: 2.0
+          required: true
+
+        - id: be-lrn-002
+          title: "Review the data model and schema migration process"
+          description: "Understand the core data model and how schema changes are reviewed and deployed."
+          estimated_hours: 1.5
+          required: true
+
+        - id: be-lrn-003
+          title: "Trace a full request through the stack"
+          description: "Walk through one end-to-end API request using logs and traces. Ask your onboarding buddy to guide you."
+          estimated_hours: 2.0
+          required: true
+
+        - id: be-lrn-004
+          title: "Submit your first pull request"
+          description: "Pick a starter bug or improvement from the backlog and go through a full PR review cycle."
+          estimated_hours: 3.0
+          required: true
+
+  fullstack:
+    display_name: "Full Stack Engineer"
+    description: "Frontend and backend - owns features end-to-end"
+    tasks:
+      environment:
+        - id: fs-env-001
+          title: "Install Node.js (LTS) and verify version"
+          description: "Install Node.js LTS via nvm or direct download. Run `node --version` to confirm."
+          estimated_hours: 0.5
+          required: true
+
+        - id: fs-env-002
+          title: "Install Docker Desktop and verify daemon is running"
+          description: "Install Docker Desktop and run `docker run hello-world` to confirm the daemon is healthy."
+          estimated_hours: 0.5
+          required: true
+
+        - id: fs-env-003
+          title: "Install Python 3.11+ and configure a virtual environment"
+          description: "Install Python via pyenv or direct download. Create a venv and confirm pip works."
+          estimated_hours: 0.5
+          required: true
+
+        - id: fs-env-004
+          title: "Install and configure VS Code with recommended extensions"
+          description: "Install VS Code with ESLint, Prettier, GitLens, Python, and Docker extensions."
+          estimated_hours: 0.5
+          required: true
+
+        - id: fs-env-005
+          title: "Clone frontend and backend repos and run both locally"
+          description: "Get both repos running locally and confirm they communicate (e.g., API calls succeed from the frontend dev server)."
+          estimated_hours: 2.0
+          required: true
+
+        - id: fs-env-006
+          title: "Install a database client and connect to local DB"
+          description: "Install TablePlus or DBeaver and connect to the local development database."
+          estimated_hours: 0.5
+          required: true
+
+        - id: fs-env-007
+          title: "Install an API testing tool (Insomnia or Postman)"
+          description: "Install Insomnia or Postman and import the team's shared API collection."
+          estimated_hours: 0.5
+          required: true
+
+      access:
+        - id: fs-acc-001
+          title: "Request Figma access and join the design system workspace"
+          description: "Get Figma access and review the design system to understand UI standards."
+          estimated_hours: 0.25
+          required: true
+
+        - id: fs-acc-002
+          title: "Join #frontend, #backend, and #design-system Slack channels"
+          description: "Stay connected to both frontend and backend discussions."
+          estimated_hours: 0.25
+          required: true
+
+        - id: fs-acc-003
+          title: "Get added to both frontend and backend GitHub teams"
+          description: "Confirm write access to all relevant repositories."
+          estimated_hours: 0.25
+          required: true
+
+        - id: fs-acc-004
+          title: "Get AWS IAM dev credentials"
+          description: "Submit an IT ticket for developer-level AWS access. Scope: dev account only."
+          estimated_hours: 0.25
+          required: true
+
+      learning:
+        - id: fs-lrn-001
+          title: "Read the system architecture overview"
+          description: "Review the system diagram covering both frontend and backend services."
+          estimated_hours: 2.0
+          required: true
+
+        - id: fs-lrn-002
+          title: "Review the frontend component library and Storybook"
+          description: "Browse the internal Storybook to understand UI components available for use."
+          estimated_hours: 1.0
+          required: true
+
+        - id: fs-lrn-003
+          title: "Trace a full request from UI to database"
+          description: "Walk through a complete user action from button click through the API to the DB and back."
+          estimated_hours: 2.0
+          required: true
+
+        - id: fs-lrn-004
+          title: "Submit your first full-stack pull request"
+          description: "Pick a small feature or bug fix that requires both frontend and backend changes."
+          estimated_hours: 4.0
+          required: true
+
+  devops:
+    display_name: "DevOps / Platform Engineer"
+    description: "Infrastructure, CI/CD, and reliability"
+    tasks:
+      environment:
+        - id: do-env-001
+          title: "Install the AWS CLI and configure local credentials"
+          description: "Install AWS CLI v2. Run `aws configure` with your credentials and confirm with `aws sts get-caller-identity`."
+          estimated_hours: 0.5
+          required: true
+
+        - id: do-env-002
+          title: "Install the GCP CLI (gcloud) and authenticate"
+          description: "Install gcloud SDK and run `gcloud auth login`. Confirm access to the dev project."
+          estimated_hours: 0.5
+          required: true
+
+        - id: do-env-003
+          title: "Install Terraform and verify version"
+          description: "Install Terraform (pin to the team's specified version via tfenv). Run `terraform --version`."
+          estimated_hours: 0.5
+          required: true
+
+        - id: do-env-004
+          title: "Install kubectl and configure kubeconfig"
+          description: "Install kubectl and run `kubectl get nodes` against the dev cluster to confirm access."
+          estimated_hours: 0.75
+          required: true
+
+        - id: do-env-005
+          title: "Install Helm and verify access to the internal chart repository"
+          description: "Install Helm and add the internal chart repo. Run `helm repo update` to confirm."
+          estimated_hours: 0.5
+          required: true
+
+        - id: do-env-006
+          title: "Install Docker Desktop and verify daemon is running"
+          description: "Install Docker Desktop and confirm you can build and push images to the internal registry."
+          estimated_hours: 0.5
+          required: true
+
+        - id: do-env-007
+          title: "Configure Vault or secrets manager CLI access"
+          description: "Install the Vault CLI (or equivalent) and authenticate against the dev Vault instance."
+          estimated_hours: 0.75
+          required: true
+
+      access:
+        - id: do-acc-001
+          title: "Get AWS IAM credentials - dev and staging environments"
+          description: "Request elevated IAM access (dev + staging). DevOps engineers typically get broader access than developers."
+          estimated_hours: 0.5
+          required: true
+
+        - id: do-acc-002
+          title: "Get added to the on-call rotation (shadow only for first month)"
+          description: "Join PagerDuty as a shadow. You should receive alerts but not be the primary responder for 30 days."
+          estimated_hours: 0.5
+          required: true
+
+        - id: do-acc-003
+          title: "Join #platform, #incidents, #deployments, and #infra-alerts Slack channels"
+          description: "These channels are the operational heartbeat of the platform team."
+          estimated_hours: 0.25
+          required: true
+
+        - id: do-acc-004
+          title: "Get access to the Terraform state backend (S3 + DynamoDB)"
+          description: "Confirm you can run `terraform init` on the infrastructure repo and access remote state."
+          estimated_hours: 0.5
+          required: true
+
+        - id: do-acc-005
+          title: "Get read access to the CI/CD platform (GitHub Actions or Jenkins)"
+          description: "Confirm you can view pipeline runs and logs for all services."
+          estimated_hours: 0.25
+          required: true
+
+      learning:
+        - id: do-lrn-001
+          title: "Review the infrastructure repository structure"
+          description: "Understand how Terraform modules are organized, how environments are separated, and where shared modules live."
+          estimated_hours: 2.0
+          required: true
+
+        - id: do-lrn-002
+          title: "Read the incident response runbook"
+          description: "Review the full incident response process, severity definitions, and escalation paths."
+          estimated_hours: 1.5
+          required: true
+
+        - id: do-lrn-003
+          title: "Shadow a deployment from staging to production"
+          description: "Observe a full deployment cycle. Review the deploy checklist, approval gates, and rollback procedure."
+          estimated_hours: 2.0
+          required: true
+
+        - id: do-lrn-004
+          title: "Review the SLI/SLO definitions and alerting rules"
+          description: "Understand what is being measured, the error budget calculation, and how alerts are tuned."
+          estimated_hours: 1.5
+          required: true
+
+        - id: do-lrn-005
+          title: "Make your first infrastructure change via pull request"
+          description: "Pick a low-risk Terraform change (tagging, variable cleanup, etc.) and submit a PR following the team's review process."
+          estimated_hours: 3.0
+          required: true
