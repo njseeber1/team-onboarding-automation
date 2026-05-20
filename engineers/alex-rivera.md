@@ -1,0 +1,226 @@
+# Onboarding Checklist - Alex Rivera
+
+**Role:** Full Stack Engineer
+**Start date:** 2024-02-01
+**Manager:** Nick Seeber
+**Onboarding buddy:** Jane Smith
+**Generated:** 2026-04-26T03:12:23Z
+
+---
+
+## How to use this checklist
+
+Work through these tasks in order. Some tasks require IT tickets or manager approval - start those early
+so they do not block your progress. Mark items complete in the CLI with:
+
+```
+onboard complete --engineer alex-rivera --item <item-id>
+```
+
+Check your overall progress at any time with:
+
+```
+onboard status --engineer alex-rivera
+```
+
+---
+
+## Day 1 goals
+
+Get these done on your first day. If anything is blocked, flag it to your manager immediately.
+
+- [ ] Laptop received and logged in
+- [ ] Corporate email account working
+- [ ] Slack access confirmed - send your manager a hello
+- [ ] Added to the team calendar and relevant recurring meetings
+- [ ] Met your onboarding buddy (set up a 30-min intro)
+- [ ] 1:1 with your manager to walk through this checklist
+
+---
+
+
+## Environment
+
+
+
+- [ ] **Install Node.js (LTS) and verify version** `fs-env-001`
+
+  Install Node.js LTS via nvm or direct download. Run `node --version` to confirm.
+
+  *Estimated time: 0.5 hour(s)*
+
+
+
+
+- [ ] **Install Docker Desktop and verify daemon is running** `fs-env-002`
+
+  Install Docker Desktop and run `docker run hello-world` to confirm the daemon is healthy.
+
+  *Estimated time: 0.5 hour(s)*
+
+
+
+
+- [ ] **Install Python 3.11+ and configure a virtual environment** `fs-env-003`
+
+  Install Python via pyenv or direct download. Create a venv and confirm pip works.
+
+  *Estimated time: 0.5 hour(s)*
+
+
+
+
+- [ ] **Install and configure VS Code with recommended extensions** `fs-env-004`
+
+  Install VS Code with ESLint, Prettier, GitLens, Python, and Docker extensions.
+
+  *Estimated time: 0.5 hour(s)*
+
+
+
+
+- [ ] **Clone frontend and backend repos and run both locally** `fs-env-005`
+
+  Get both repos running locally and confirm they communicate (e.g., API calls succeed from the frontend dev server).
+
+  *Estimated time: 2.0 hour(s)*
+
+
+
+
+- [ ] **Install a database client and connect to local DB** `fs-env-006`
+
+  Install TablePlus or DBeaver and connect to the local development database.
+
+  *Estimated time: 0.5 hour(s)*
+
+
+
+
+- [ ] **Install an API testing tool (Insomnia or Postman)** `fs-env-007`
+
+  Install Insomnia or Postman and import the team's shared API collection.
+
+  *Estimated time: 0.5 hour(s)*
+
+
+
+
+
+## Access
+
+
+
+- [ ] **Request Figma access and join the design system workspace** `fs-acc-001`
+
+  Get Figma access and review the design system to understand UI standards.
+
+  *Estimated time: 0.25 hour(s)*
+
+
+
+
+- [ ] **Join #frontend, #backend, and #design-system Slack channels** `fs-acc-002`
+
+  Stay connected to both frontend and backend discussions.
+
+  *Estimated time: 0.25 hour(s)*
+
+
+
+
+- [ ] **Get added to both frontend and backend GitHub teams** `fs-acc-003`
+
+  Confirm write access to all relevant repositories.
+
+  *Estimated time: 0.25 hour(s)*
+
+
+
+
+- [ ] **Get AWS IAM dev credentials** `fs-acc-004`
+
+  Submit an IT ticket for developer-level AWS access. Scope: dev account only.
+
+  *Estimated time: 0.25 hour(s)*
+
+
+
+
+
+## Learning
+
+
+
+- [ ] **Read the system architecture overview** `fs-lrn-001`
+
+  Review the system diagram covering both frontend and backend services.
+
+  *Estimated time: 2.0 hour(s)*
+
+
+
+
+- [ ] **Review the frontend component library and Storybook** `fs-lrn-002`
+
+  Browse the internal Storybook to understand UI components available for use.
+
+  *Estimated time: 1.0 hour(s)*
+
+
+
+
+- [ ] **Trace a full request from UI to database** `fs-lrn-003`
+
+  Walk through a complete user action from button click through the API to the DB and back.
+
+  *Estimated time: 2.0 hour(s)*
+
+
+
+
+- [ ] **Submit your first full-stack pull request** `fs-lrn-004`
+
+  Pick a small feature or bug fix that requires both frontend and backend changes.
+
+  *Estimated time: 4.0 hour(s)*
+
+
+
+
+
+
+---
+
+## Week 2 goals
+
+Once your environment is solid and you have the lay of the land, shift focus here.
+
+- [ ] Attend your first sprint planning or team standup
+- [ ] Review at least two open pull requests (read and leave a comment)
+- [ ] Identify a "good first issue" to take on
+- [ ] Set up regular 1:1 cadence with your manager
+
+---
+
+## 30-day checkpoint
+
+Your manager will review these with you at the end of your first month.
+
+- [ ] All required tasks above are marked complete
+- [ ] You have shipped at least one change to the codebase
+- [ ] You understand the team's current priorities and how your work fits in
+- [ ] You know the escalation path for incidents and production issues
+- [ ] You feel comfortable asking questions - from your team, your buddy, and your manager
+
+---
+
+## Notes
+
+Use this space to capture open questions, blockers, or things you want to follow up on.
+
+*(Add your notes here)*
+
+---
+
+*Generated by [team-onboarding-automation](https://github.com/njseeber1/team-onboarding-automation)*
